@@ -231,9 +231,5 @@ Add screenshots into `docs/screenshots/` and link here:
 - PDF valuation export
 - Saved searches
 
-## CV Positioning
-
-Suggested CV line:
-
 **GeoEstate Insight - Map-Based Property Analysis Tool**  
 Developed a full-stack web application using React, Django, and Leaflet to visualize and analyze residential property data through an interactive map interface. Implemented filtering, location-based property exploration, statistical summaries, and a basic valuation module using district-level price-per-square-meter benchmarks. Designed REST APIs for property retrieval, analytics, and valuation, and deployed the application as a live demo.
